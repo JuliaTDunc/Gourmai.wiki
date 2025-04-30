@@ -1,1 +1,1 @@
-![DB Schema](https://dbdiagram.io/d/Gourmai-6811c0e41ca52373f5ec9fa1)
+![Screen Shot 2025-04-29 at 11 28 15 PM](https://github.com/user-attachments/assets/47a86e53-6b1f-4f03-8707-2b8954157121)
