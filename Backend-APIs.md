@@ -7,9 +7,9 @@
 ### POST /users/:userId/pantry
 ***
 ## Spoonacular API
-GET /recipes/:id/ingredients
-GET /recipes/:id/information
-GET /recipes/:id/nutrition
+### GET /recipes/:id/ingredients
+### GET /recipes/:id/information
+### GET /recipes/:id/nutrition
 ***
 ## Google ML Kit
-/vision/label/text
+### /vision/label/text
