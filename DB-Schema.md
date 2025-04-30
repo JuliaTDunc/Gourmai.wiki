@@ -1,1 +1,1 @@
-<iframe width="560" height="315" src='https://dbdiagram.io/e/6811c0e41ca52373f5ec9fa1/6811c3671ca52373f5ecf3bb'> </iframe>
+![DB Schema](https://dbdiagram.io/d/Gourmai-6811c0e41ca52373f5ec9fa1)
