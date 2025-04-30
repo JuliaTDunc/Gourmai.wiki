@@ -7,6 +7,8 @@
 ## Firebase Firestore
  GET /users/:userId/pantry
  POST /users/:userId/pantry
+ GET /users/:userId/recipes
+ POST /users/:userId/recipes
 ***
 ## Spoonacular API
  GET /recipes/:id/ingredients
